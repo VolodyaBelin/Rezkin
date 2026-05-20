@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>Rezka — Університети</title>
+</head>
+
+<body>
+
+    <header>
+        <div class="menu">
+            <img src="img/1.jpg" alt="" class="logo">
+            <h3>E-learning</h3>
+            <a href="me.html" class="button1">Контакти</a>
+        </div>
+    </header>
+
+    <div class="info">
+        <h1>Майбутнє освіти вже тут</h1>
+        <h3>Обирай найкращі університети країни та навчайся передовими технологіями!</h3>
+        <div class="menu3">
+            <h3>Випущено 22 тис + учнів</h3>
+            <h3>1000+ 200-бальників </h3>
+            <h3>У списках Forbes</h3>
+        </div>
+    </div>
+
+    <div class="uni-grid">
+        <div class="uni-card" onclick="selectUniversity('kpi')">
+            <img src="img/kpi.jpg" alt="КПІ" class="uni-img">
+            <h3>КПІ ім. Ігоря Сікорського</h3>
+            <p>Технічна освіта та найпотужніші IT-напрямки в Україні.</p>
+        </div>
+
+        <div class="uni-card" onclick="selectUniversity('lnu')">
+            <img src="img/lpu.jpg" alt="ЛНУ" class="uni-img">
+            <h3>ЛНУ ім. Івана Франка</h3>
+            <p>Класичний університет із глибокими європейськими традиціями.</p>
+        </div>
+
+        <div class="uni-card" onclick="selectUniversity('lp')">
+            <img src="img/lp.jpg" alt="ЛП" class="uni-img">
+            <h3>Львівська Політехніка</h3>
+            <p>Провідний центр інженерії, архітектури та технологій.</p>
+        </div>
+
+        <div class="uni-card" onclick="selectUniversity('knu')">
+            <img src="img/knu.jpg" alt="КНУ" class="uni-img">
+            <h3>КНУ ім. Тараса Шевченка</h3>
+            <p>Головний вуз країни, природничі та правові науки.</p>
+        </div>
+    </div>
+
+    <div id="dynamic-content" class="content-display    ">
+        <h2>Оберіть університет вище</h2>
+        <p>Натисніть на будь-яку картку, щоб переглянути детальну інформацію про факультети та умови.</p>
+    </div>
+
+    <div class="cloud6">
+        <h1>ЗАЦІКАВИЛИ? ПРИЄДНУЙСЯ!</h1>
+        <a href="me.html" class="button2">Приєднатися</a>
+    </div>
+
+    <footer>
+        <div class="textAndButtons">
+            <div class="text">
+                <div class="textNoButtons">
+                    <div class="WithLogo">
+                        <img src="img/1.jpg" alt="" class="logo">
+                        <h3>E-learning</h3>
+                    </div>
+                    <div class="WithNoLogo">
+                        <h3>Освіта майбутнього вже тут, приєднуйся!</h3>
+                        <h3>lalatheBestNavchannyaRezka@gmail.com</h3>
+                        <h3>+1 675 944 92 43</h3>
+                    </div>
+                </div>
+                <div class="buttons">
+                    <a href="me.html" class="button2">Про нас</a>
+                    <a href="me.html" class="button2">Навчання</a>
+                    <a href="me.html" class="button2">Контакти</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
